@@ -1,3 +1,3 @@
 export function something() {
-  console.log('Hello!');
+  console.log('Hello world!');
 }
